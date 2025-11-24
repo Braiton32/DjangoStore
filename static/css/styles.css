@@ -8,3 +8,14 @@ body {
 h1 {
     color: #007bff;
 }
+
+.welcome {
+    color: green;
+    text-align: center;
+    margin-top: 50px;
+}
+.name {
+    color: purple;
+    text-align: center;
+    font-style: italic;
+}

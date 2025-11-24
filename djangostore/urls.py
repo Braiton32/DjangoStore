@@ -15,13 +15,15 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 
+# djangostore/urls.py
 from django.contrib import admin
-from django.urls import path
-from django.conf import settings # Importar settings
-from django.conf.urls.static import static # Importar static
+from django.urls import path, include # Importar include
+from django.conf import settings
+from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', include('home.urls')), # Incluir URLs de la app home
 ]
 
 if settings.DEBUG:

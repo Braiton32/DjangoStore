@@ -30,10 +30,9 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'home.apps.HomeConfig',
-    'products.apps.ProductsConfig',
-]
-
+    'home.apps.HomeConfig',       # <-- Asegúrate de que tenga coma
+    'products.apps.ProductsConfig', # <-- Asegúrate de que tenga coma (o sea el último elemento)
+] # <-- Aquí no va coma
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
